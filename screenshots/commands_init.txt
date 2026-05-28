@@ -1,0 +1,11 @@
+$ npm init -y
+Создан package.json с данными проекта.
+
+$ npx gitignore node
+Создан .gitignore для Node.js.
+
+$ npm i -D typescript @types/node
+TypeScript и типы Node.js добавлены в devDependencies.
+
+$ npx tsc --init --strict --rootDir src --outDir dist --module commonjs --target esnext
+Создан tsconfig.json со строгой проверкой типов.

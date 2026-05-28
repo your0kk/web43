@@ -1,0 +1,10 @@
+.gitignore
+README.md
+dist/pract.js
+package.json
+screenshots/build_start_output.txt
+screenshots/commands_init.txt
+screenshots/project_structure.txt
+screenshots/run_output.txt
+src/pract.ts
+tsconfig.json

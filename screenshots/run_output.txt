@@ -1,0 +1,48 @@
+
+> typescript-practice-43-ushakov@1.0.0 start
+> node dist/pract.js
+
+=== 1. Базовые типы ===
+unknown после проверки типа: СТРОКА С НЕИЗВЕСТНЫМ ТИПОМ
+{
+  id: 5,
+  company: 'Corporation',
+  isPublished: true,
+  tags: [ 'TypeScript', 'JavaScript' ],
+  mixedValues: [ 'lesson', 43, 'typescript' ],
+  x: 'теперь это строка'
+}
+
+=== 2. Интерфейсы, опциональные поля и типы функций ===
+No age of the user
+Hello from User.greet()
+hello world
+multiply(6, 7) = 42
+
+=== 3. Union: объединение типов ===
+ID is equal to ID_123
+ID is equal to 123
+
+=== 4. Intersection: склейка двух интерфейсов ===
+Contract signed by Anna, email: anna@gmail.com, creditScore: 800
+
+=== 5. Enum: перечисление ===
+User not authorized
+No user was found with that username
+Wrong credentials
+Internal error
+
+=== 6. Generics: обобщенные типы ===
+Anna
+[ 'Anna', 'Echo BR' ]
+56
+
+=== 7. Readonly: только для чтения ===
+{
+  employeeId: 1,
+  name: 'Jessica',
+  startDate: 2026-01-15T00:00:00.000Z,
+  department: 'Finance'
+}
+
+=== Работа выполнена успешно ===

@@ -1,0 +1,22 @@
+{
+  "name": "typescript-practice-43-ushakov",
+  "version": "1.0.0",
+  "description": "Самостоятельная работа №1: введение в TypeScript, базовые типы и строгая типизация",
+  "main": "dist/pract.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/pract.js"
+  },
+  "keywords": [
+    "typescript",
+    "nodejs",
+    "natk",
+    "practice"
+  ],
+  "author": "Ушаков Юрий Сергеевич, ПР-25.106",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "typescript": "^5.8.3"
+  }
+}
